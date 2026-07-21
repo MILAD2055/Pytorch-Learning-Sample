@@ -20,3 +20,5 @@
 | 16 | Update the model | With `step`, we make the model one step better. |
 | 17 | Test / Validation | We test the model with data it has not seen before. |
 | 18 | New prediction | We give the model a new sample and get an answer. |
+Finish
+
